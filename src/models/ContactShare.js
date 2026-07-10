@@ -1,4 +1,3 @@
-// backend/src/models/ContactShare.js
 import mongoose from 'mongoose';
 
 const contactShareSchema = new mongoose.Schema(

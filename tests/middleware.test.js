@@ -1,4 +1,3 @@
-// backend/tests/middleware.test.js
 import request       from 'supertest';
 import express       from 'express';
 import { protect }   from '../src/middleware/auth.js';

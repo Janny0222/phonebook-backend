@@ -1,4 +1,3 @@
-// backend/src/controllers/contact.controller.js
 import { Contact }      from '../models/Contact.js';
 import { ContactShare } from '../models/ContactShare.js';
 import { User }         from '../models/User.js';

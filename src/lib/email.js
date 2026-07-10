@@ -1,7 +1,3 @@
-// backend/src/lib/email.js
-// Transactional email via Brevo HTTP API (https://developers.brevo.com/docs/send-a-transactional-email).
-// Uses fetch (Node 18+) instead of an SDK — no extra dependency, no SDK version drift,
-// and HTTPS so it works on Render regardless of SMTP port restrictions.
 
 const BREVO_ENDPOINT = 'https://api.brevo.com/v3/smtp/email';
 

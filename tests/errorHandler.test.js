@@ -1,4 +1,3 @@
-// backend/tests/errorHandler.test.js
 import request from 'supertest';
 import express from 'express';
 import { errorHandler } from '../src/middleware/errorHandler.js';

@@ -1,17 +1,8 @@
-// backend/src/middleware/errorHandler.js
 
-/**
- * asyncHandler — wraps an async route handler and passes rejections to next().
- * Usage: router.get('/', asyncHandler(async (req, res) => { ... }))
- */
 export function asyncHandler(fn) {
   return (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 }
 
-/**
- * Global error handler — must be registered LAST in app.js.
- * Catches anything passed to next(err).
- */
 export function errorHandler(err, _req, res, _next) {
   console.error('[ErrorHandler]', err);
 

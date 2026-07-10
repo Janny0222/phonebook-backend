@@ -1,4 +1,3 @@
-// backend/tests/health.test.js
 import request from 'supertest';
 import app from '../src/app.js';
 

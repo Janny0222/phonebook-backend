@@ -1,4 +1,4 @@
-// backend/src/controllers/auth.controller.js
+
 import { User }               from '../models/User.js';
 import { PasswordResetToken } from '../models/PasswordResetToken.js';
 import { createJWT, generateResetToken, hashToken } from '../lib/token.js';

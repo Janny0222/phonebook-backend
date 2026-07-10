@@ -1,8 +1,6 @@
-// backend/src/middleware/upload.js
 import multer from 'multer';
 import { uploadToCloudinary } from '../lib/cloudinary.js';
 
-// Store in memory so we can pipe buffer to Cloudinary
 const storage = multer.memoryStorage();
 
 export const upload = multer({

@@ -1,4 +1,3 @@
-// backend/tests/auth.reset.test.js
 import request from 'supertest';
 import app     from '../src/app.js';
 import { User }               from '../src/models/User.js';
@@ -7,7 +6,6 @@ import { generateResetToken } from '../src/lib/token.js';
 
 process.env.JWT_SECRET      = 'test_secret_1234';
 process.env.FRONTEND_URL    = 'http://localhost:5173';
-// Provide a dummy key so the email send has something to send (errors are caught in controller)
 process.env.BREVO_API_KEY   = 'test_fake_key';
 
 describe('POST /api/auth/forgot-password', () => {

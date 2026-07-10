@@ -1,4 +1,3 @@
-// backend/tests/models.test.js
 import { User }               from '../src/models/User.js';
 import { Role }               from '../src/models/Role.js';
 import { Contact }            from '../src/models/Contact.js';

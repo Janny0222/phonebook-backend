@@ -1,4 +1,3 @@
-// backend/src/controllers/user.controller.js
 import { User }        from '../models/User.js';
 import { ActivityLog } from '../models/ActivityLog.js';
 import { logActivity } from '../lib/activityLog.js';

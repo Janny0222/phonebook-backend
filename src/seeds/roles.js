@@ -1,4 +1,3 @@
-// backend/src/seeds/roles.js
 import { Role } from '../models/Role.js';
 
 export async function seedRoles() {

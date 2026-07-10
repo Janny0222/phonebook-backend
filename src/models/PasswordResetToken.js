@@ -1,4 +1,3 @@
-// backend/src/models/PasswordResetToken.js
 import mongoose from 'mongoose';
 
 const passwordResetTokenSchema = new mongoose.Schema(

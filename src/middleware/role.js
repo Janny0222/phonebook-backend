@@ -1,8 +1,4 @@
-// backend/src/middleware/role.js
 
-/**
- * Usage: router.get('/admin-only', protect, checkRole('admin', 'super_admin'), handler)
- */
 export function checkRole(...roles) {
   return (req, res, next) => {
     if (!req.user) return res.status(401).json({ error: 'Not authenticated' });

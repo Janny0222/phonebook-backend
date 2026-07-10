@@ -1,4 +1,3 @@
-// backend/src/middleware/auth.js
 import { verifyJWT } from '../lib/token.js';
 import { User }      from '../models/User.js';
 

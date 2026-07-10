@@ -1,4 +1,3 @@
-// backend/src/lib/cloudinary.js
 import { v2 as cloudinary } from 'cloudinary';
 import { Readable } from 'stream';
 
@@ -8,12 +7,6 @@ cloudinary.config({
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
-/**
- * Upload an in-memory buffer to Cloudinary.
- * @param {Buffer} buffer
- * @param {string} folder  Cloudinary folder, e.g. 'phonebook/contacts'
- * @returns {Promise<string>} Secure URL of the uploaded image
- */
 export function uploadToCloudinary(buffer, folder = 'phonebook/contacts') {
   return new Promise((resolve, reject) => {
     const stream = cloudinary.uploader.upload_stream(

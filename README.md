@@ -42,7 +42,7 @@ cp .env.example .env
 | `MONGODB_URI` | MongoDB connection string |
 | `JWT_SECRET` | Secret key for signing JWTs |
 | `JWT_EXPIRES_IN` | JWT expiry (e.g. `7d`) |
-| `RESEND_API_KEY` | API key from [resend.com](https://resend.com) |
+| `BREVO_API_KEY` | API key from [brevo.com](https://app.brevo.com/) |
 | `EMAIL_FROM` | Sender address (e.g. `noreply@yourdomain.com`) |
 | `FRONTEND_URL` | Frontend URL for password reset links |
 | `CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name |

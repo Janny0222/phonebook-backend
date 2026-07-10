@@ -1,4 +1,3 @@
-// backend/src/config/db.js
 import mongoose from 'mongoose';
 
 export async function connectMongo() {
