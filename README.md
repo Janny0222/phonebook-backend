@@ -8,7 +8,7 @@ REST API for a phonebook system with authentication, user management, and contac
 - **Framework:** Express 4
 - **Database:** MongoDB via Mongoose (active) · MySQL/Sequelize (commented out — same schema)
 - **Auth:** JWT (jsonwebtoken) · bcryptjs
-- **Email:** Resend
+- **Email:** Brevo (transactional email API)
 - **Photos:** Cloudinary
 - **Testing:** Jest + Supertest + mongodb-memory-server
 
@@ -43,8 +43,9 @@ cp .env.example .env
 | `JWT_SECRET` | Secret key for signing JWTs |
 | `JWT_EXPIRES_IN` | JWT expiry (e.g. `7d`) |
 | `BREVO_API_KEY` | API key from [brevo.com](https://app.brevo.com/) |
-| `EMAIL_FROM` | Sender address (e.g. `noreply@yourdomain.com`) |
-| `FRONTEND_URL` | Frontend URL for password reset links |
+| `EMAIL_FROM` | Verified sender address in Brevo (e.g. `you@example.com`) |
+| `EMAIL_FROM_NAME` | Display name shown to recipients (e.g. `Phonebook`) |
+| `FRONTEND_URL` | Frontend URL for password reset links (no trailing slash) |
 | `CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name |
 | `CLOUDINARY_API_KEY` | Cloudinary API key |
 | `CLOUDINARY_API_SECRET` | Cloudinary API secret |
@@ -201,7 +202,7 @@ backend/
 │   │   └── contact.routes.js
 │   ├── lib/
 │   │   ├── token.js            JWT + reset token helpers
-│   │   ├── email.js            Resend wrapper
+│   │   ├── email.js            Brevo email wrapper
 │   │   ├── activityLog.js      Fire-and-forget logger
 │   │   └── cloudinary.js       Photo upload helper
 │   ├── seeds/
@@ -232,12 +233,12 @@ backend/
 1. Push repo to GitHub
 2. Create a new **Web Service** on [render.com](https://render.com)
 3. Connect your repo and set:
-   - **Root Directory:** `backend`
    - **Build Command:** `npm install`
    - **Start Command:** `npm start`
-4. Add all environment variables from the table above
-5. Deploy — check logs for `MongoDB connected` and `Roles seeded`
-6. Health check: `GET https://<your-app>.onrender.com/api/health` → `{ "status": "ok" }`
+4. Add all environment variables from the table above (do **not** set `PORT` — Render injects it)
+5. In MongoDB Atlas → **Network Access**, allow `0.0.0.0/0` so Render can connect
+6. Deploy — check logs for `MongoDB connected` and `Roles seeded`
+7. Health check: `GET https://<your-app>.onrender.com/api/health` → `{ "status": "ok" }`
 
 ---
 
